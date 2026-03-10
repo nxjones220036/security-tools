@@ -22,5 +22,5 @@ cat "$PACKAGE_LIST" | xargs -n "$BATCH_SIZE" bash -c '
 		# Optional: Clean package cache after each update
 		sudo apt clean
 	done
-'_
+'
 echo "All packages processed."
